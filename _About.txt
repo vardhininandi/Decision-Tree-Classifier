@@ -1,0 +1,6 @@
+This work builds a Decision Tree Classifier using the Bank Marketing dataset.
+Libraries such as pandas, scikit-learn, and matplotlib were used to process the data and train the model.
+Categorical columns were encoded using one-hot encoding, and the dataset was split into training and testing sets.
+A Decision Tree Classifier was then trained to predict whether a customer would subscribe to a term deposit.
+Model performance was evaluated using metrics like accuracy, confusion matrix, and classification report.
+The decision tree was also visualized to better understand how the model makes predictions.
